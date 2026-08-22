@@ -1,3 +1,4 @@
+import pytest
 from solution import Solution
 
 
@@ -26,3 +27,7 @@ def test_n_equals_30():
     assert result[29] == "FizzBuzz"
     assert result[2] == "Fizz"
     assert result[4] == "Buzz"
+
+
+if __name__ == "__main__":
+    pytest.main([__file__, "-v"])

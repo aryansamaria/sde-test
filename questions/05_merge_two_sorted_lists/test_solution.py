@@ -1,3 +1,4 @@
+import pytest
 from solution import Solution
 from common.linked_list import build_linked_list, linked_list_to_list
 
@@ -28,3 +29,7 @@ def test_different_lengths():
 
 def test_negative_values():
     assert merge([-5, -2, 0], [-3, -1, 4]) == [-5, -3, -2, -1, 0, 4]
+
+
+if __name__ == "__main__":
+    pytest.main([__file__, "-v"])

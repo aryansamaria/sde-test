@@ -1,3 +1,4 @@
+import pytest
 from solution import Solution
 
 
@@ -23,3 +24,7 @@ def test_example_3():
 def test_negative_numbers():
     result = Solution().twoSum([-3, 4, 3, 90], 0)
     assert normalize(result) == (0, 2)
+
+
+if __name__ == "__main__":
+    pytest.main([__file__, "-v"])

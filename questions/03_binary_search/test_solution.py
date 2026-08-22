@@ -1,3 +1,4 @@
+import pytest
 from solution import Solution
 
 
@@ -23,3 +24,7 @@ def test_target_at_start():
 
 def test_target_at_end():
     assert Solution().search([1, 2, 3, 4, 5], 5) == 4
+
+
+if __name__ == "__main__":
+    pytest.main([__file__, "-v"])

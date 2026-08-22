@@ -1,3 +1,4 @@
+import pytest
 from solution import Solution
 
 
@@ -14,3 +15,7 @@ def test_n_equals_5():
     assert len(result) == 5
     for i, row in enumerate(result, start=1):
         assert row == "*" * i
+
+
+if __name__ == "__main__":
+    pytest.main([__file__, "-v"])

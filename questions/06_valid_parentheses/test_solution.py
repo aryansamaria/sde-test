@@ -1,3 +1,4 @@
+import pytest
 from solution import Solution
 
 
@@ -31,3 +32,7 @@ def test_single_close_bracket():
 
 def test_nested_same_type():
     assert Solution().isValid("((()))") is True
+
+
+if __name__ == "__main__":
+    pytest.main([__file__, "-v"])
